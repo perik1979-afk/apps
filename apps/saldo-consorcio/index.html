@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saldo Consorcio Andalucía · Apps de Perik</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, #12241c 0%, #16213e 100%);
+    color: #eee;
+    min-height: 100vh;
+    padding: 2rem 1rem;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; }
+  a { color: #7bed9f; }
+  .back { text-decoration: none; font-size: .9rem; }
+  .hero { text-align: center; margin: 1.5rem 0 2rem; }
+  .hero .emoji { font-size: 4rem; }
+  h1 {
+    font-size: 1.7rem;
+    margin-top: .6rem;
+    background: linear-gradient(90deg, #2ecc71, #7bed9f);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .version { color: #999; margin-top: .3rem; font-size: .9rem; }
+  .desc { color: #ccd; line-height: 1.55; margin-bottom: 1.5rem; }
+  .btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background: linear-gradient(90deg, #007A33, #2ecc71);
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.15rem;
+    padding: 1rem;
+    border-radius: 12px;
+    margin-bottom: .6rem;
+  }
+  .btn:hover { filter: brightness(1.1); }
+  .size { text-align: center; color: #889; font-size: .85rem; margin-bottom: 2rem; }
+  h2 { font-size: 1.1rem; margin: 1.4rem 0 .6rem; color: #7bed9f; }
+  ul, ol { margin-left: 1.3rem; line-height: 1.7; color: #ccd; }
+  .note {
+    background: #0f3460;
+    border: 1px solid #1a4a7a;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-top: 1.5rem;
+    color: #aab;
+    font-size: .9rem;
+    line-height: 1.5;
+  }
+  footer { text-align: center; margin-top: 3rem; color: #556; font-size: .85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">← Volver a Apps de Perik</a>
+  <div class="hero">
+    <div class="emoji">🚌💳</div>
+    <h1>Saldo Consorcio Andalucía</h1>
+    <p class="version">v1 · 29 dic 2026 · Android (APK)</p>
+  </div>
+  <p class="desc">
+    Consulta el <strong>saldo de tu tarjeta del Consorcio de Transporte de Andalucía</strong>
+    acercándola al móvil (NFC): saldo actual, tipo de tarjeta, historial de viajes con fechas,
+    respuesta por voz y colores andaluces. <strong>Sin anuncios, sin internet y sin registro:</strong>
+    todo se queda en tu teléfono.
+  </p>
+  <a class="btn" href="saldo-consorcio-andalucia.apk" download>⬇️ Descargar APK (6,5 MB)</a>
+  <p class="size">Android con NFC · instalación directa, no requiere Play Store</p>
+
+  <h2>📲 Cómo instalarla</h2>
+  <ol>
+    <li>Pulsa el botón y descarga el APK.</li>
+    <li>Ábrelo desde el gestor de descargas del teléfono.</li>
+    <li>Si Android avisa, permite <em>«Instalar apps desconocidas»</em> (esta web no está en Play Store).</li>
+    <li>Abre la app, guarda tu tarjeta y acércala al NFC para consultar el saldo.</li>
+  </ol>
+
+  <h2>✨ Qué incluye</h2>
+  <ul>
+    <li>Saldo por NFC con verificación contra la copia de seguridad de la tarjeta.</li>
+    <li>Respuesta por voz al escanear, con interruptor para activarla o apagarla.</li>
+    <li>Varias tarjetas guardadas (nombre, color y área del Consorcio).</li>
+    <li>Historial de saldo con gráfica, y viajes leídos de la memoria de la tarjeta.</li>
+    <li>Datos técnicos de la lectura y exportación/importación JSON.</li>
+  </ul>
+
+  <div class="note">
+    🔒 Al no estar en Play Store, el teléfono pedirá permiso de instalación la primera vez.
+    La app no pide conexión a internet ni muestra anuncios: funciona al 100% en local.
+    Cuando suba una versión nueva, basta con descargarla de nuevo e instalarla encima
+    (se conservan tus tarjetas y tu historial).
+  </div>
+
+  <footer>Hecho con OpenCode · <span id="fecha"></span></footer>
+</div>
+<script>document.getElementById("fecha").textContent = new Date().toLocaleDateString("es-ES");</script>
+</body>
+</html>

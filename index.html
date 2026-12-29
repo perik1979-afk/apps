@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apps de Perik</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, #12241c 0%, #16213e 100%);
+    color: #eee;
+    min-height: 100vh;
+    padding: 2rem 1rem;
+  }
+  header { text-align: center; margin-bottom: 2.5rem; }
+  h1 {
+    font-size: 2.2rem;
+    background: linear-gradient(90deg, #2ecc71, #7bed9f);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  header p { color: #999; margin-top: .5rem; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  .card {
+    background: #0f3460;
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-decoration: none;
+    color: #eee;
+    transition: transform .15s, box-shadow .15s;
+    border: 1px solid #1a4a7a;
+    display: block;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(46, 204, 113, .25);
+  }
+  .card .emoji { font-size: 2.5rem; }
+  .card h2 { margin: .6rem 0 .3rem; font-size: 1.2rem; }
+  .card p { color: #aab; font-size: .9rem; }
+  .card .dl { display: inline-block; margin-top: .8rem; color: #7bed9f; font-size: .85rem; }
+  .vacio {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #778;
+    padding: 3rem 1rem;
+    border: 2px dashed #334;
+    border-radius: 12px;
+  }
+  footer { text-align: center; margin-top: 3rem; color: #556; font-size: .85rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>📱 Apps de Perik</h1>
+  <p>Aplicaciones hechas por mí · descarga directa en APK</p>
+</header>
+
+<main class="grid" id="grid">
+  <div class="vacio">
+    <p>Aquí aparecerán las apps en cuanto las suba. 🚀</p>
+  </div>
+</main>
+
+<footer>Hecho con OpenCode · <span id="fecha"></span></footer>
+
+<script>
+  // Añade apps aquí: cada entrada es {archivo, emoji, titulo, desc}
+  const APPS = [
+    { archivo: "apps/saldo-consorcio/index.html", emoji: "🚌", titulo: "Saldo Consorcio Andalucía", desc: "Consulta el saldo y tus viajes de la tarjeta del Consorcio por NFC. Sin anuncios ni internet" },
+  ];
+
+  const grid = document.getElementById("grid");
+  if (APPS.length > 0) {
+    grid.innerHTML = "";
+    for (const a of APPS) {
+      const el = document.createElement("a");
+      el.className = "card";
+      el.href = a.archivo;
+      el.innerHTML = `<div class="emoji">${a.emoji}</div><h2>${a.titulo}</h2><p>${a.desc}</p><span class="dl">⬇️ Ver y descargar</span>`;
+      grid.appendChild(el);
+    }
+  }
+  document.getElementById("fecha").textContent = new Date().toLocaleDateString("es-ES");
+</script>
+</body>
+</html>
