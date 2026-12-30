@@ -63,12 +63,12 @@
   <div class="hero">
     <div class="emoji">🚌💳</div>
     <h1>Saldo Consorcio Andalucía</h1>
-    <p class="version">v2 · 30 dic 2026, 09:00 · Android (APK)</p>
+    <p class="version">v4 · 30 dic 2026, 09:20 · Android (APK)</p>
   </div>
   <p class="desc">
     Consulta el <strong>saldo de tu tarjeta del Consorcio de Transporte de Andalucía</strong>
-    acercándola al móvil (NFC): saldo actual, tipo de tarjeta, historial de viajes con fechas,
-    respuesta por voz y colores andaluces. <strong>Sin anuncios, sin internet y sin registro:</strong>
+    acercándola al móvil (NFC): saldo actual, tipo de tarjeta, historial de viajes con fecha,
+    hora, pasajeros e importe estimado, respuesta por voz y colores andaluces. <strong>Sin anuncios, sin internet y sin registro:</strong>
     todo se queda en tu teléfono.
   </p>
   <a class="btn" href="saldo-consorcio-andalucia.apk" download>⬇️ Descargar APK (6,5 MB)</a>
@@ -87,19 +87,27 @@
     <li>Saldo por NFC con verificación contra la copia de seguridad de la tarjeta.</li>
     <li>Respuesta por voz al escanear, con interruptor para activarla o apagarla.</li>
     <li>Varias tarjetas guardadas (nombre, color y área del Consorcio).</li>
-    <li>Historial de saldo con gráfica, y viajes leídos de la memoria de la tarjeta.</li>
+    <li>Historial de saldo con gráfica, y viajes leídos de la memoria de la tarjeta
+        (fecha, hora, pasajeros e importe estimado).</li>
     <li>Datos técnicos de la lectura y exportación/importación JSON.</li>
   </ul>
 
-  <h2>🕒 Novedades de la v2</h2>
+  <h2>🕒 Novedades de la v4</h2>
   <ul>
-    <li><strong>Reloj por tarjeta:</strong> cada tarjeta guarda su propio desfase de
-        hora; en el detalle de la tarjeta, «Reloj de la tarjeta → Ajustar» lo corrige
-        y recalcula el historial de viajes al momento, sin re-escanear.</li>
-    <li>Horas corregidas a la hora local real del teléfono (antes sumaba una hora).</li>
-    <li>Códigos de línea/parada y de zona visibles en cada viaje.</li>
-    <li>Los viajes de tarifa gratuita (menores de 15 años) se muestran como
-        «Gratuito (0,00 €)» en lugar de un importe aproximado.</li>
+    <li><strong>Fecha y hora corregidas:</strong> decodificación por bits validada con
+        las tarjetas joven y del Consorcio; al abrir la app se recalcula el historial
+        guardado sin tener que re-escanear.</li>
+    <li><strong>Importe estimado por viaje:</strong> se calcula con los céntimos del
+        registro multiplicados por los pasajeros. En el sistema de saltos, el registro
+        de subida es un cargo provisional y el de destino completa la diferencia
+        (por ejemplo, 4 pasajeros × 0,55 € + 4 × 0,29 € = 3,36 € para el trayecto del
+        29-dic, frente a 3,37 € reales).</li>
+    <li><strong>Pasajeros visibles</strong> en cada viaje (1 pasajero, 4 pasajeros...)
+        con la tarifa por pasajero.</li>
+    <li><strong>Metro:</strong> se muestra la tarifa base (0,49 €) y «Gratuito (0,00 €)»
+        para la tarifa joven de menores de 15 años.</li>
+    <li><strong>Reloj por tarjeta:</strong> «Reloj de la tarjeta → Ajustar» corrige el
+        desfase de la hora y recalcula el historial al momento.</li>
   </ul>
 
   <div class="note">
