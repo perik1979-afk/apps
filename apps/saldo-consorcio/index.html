@@ -54,6 +54,13 @@
     font-size: .9rem;
     line-height: 1.5;
   }
+  .shot { text-align: center; margin: .9rem 0; }
+  .shot img {
+    max-width: 100%;
+    border-radius: 12px;
+    border: 1px solid #2a3a5a;
+  }
+  .shot figcaption { color: #889; font-size: .8rem; margin-top: .3rem; }
   footer { text-align: center; margin-top: 3rem; color: #556; font-size: .85rem; }
 </style>
 </head>
@@ -63,7 +70,7 @@
   <div class="hero">
     <div class="emoji">🚌💳</div>
     <h1>Saldo Consorcio Andalucía</h1>
-    <p class="version">v4 · 30 dic 2026, 09:20 · Android (APK)</p>
+    <p class="version">v4 · 30 dic 2026, 09:30 · Android (APK)</p>
   </div>
   <p class="desc">
     Consulta el <strong>saldo de tu tarjeta del Consorcio de Transporte de Andalucía</strong>
@@ -74,13 +81,28 @@
   <a class="btn" href="saldo-consorcio-andalucia.apk" download>⬇️ Descargar APK (6,5 MB)</a>
   <p class="size">Android con NFC · instalación directa, no requiere Play Store</p>
 
-  <h2>📲 Cómo instalarla</h2>
+  <h2>📲 Cómo instalarla (paso a paso)</h2>
   <ol>
-    <li>Pulsa el botón y descarga el APK.</li>
+    <li>Pulsa el botón de arriba y descarga el APK.</li>
     <li>Ábrelo desde el gestor de descargas del teléfono.</li>
-    <li>Si Android avisa, permite <em>«Instalar apps desconocidas»</em> (esta web no está en Play Store).</li>
+    <li>Como la app <strong>no está verificada por Google</strong>, el móvil pedirá
+        permiso: acepta <em>«Permitir» / «Instalar apps de origen desconocido»</em>
+        para poder instalarla.</li>
+    <li>Aparecerá el aviso de <strong>Google Play Protect</strong> («Aplicación
+        bloqueada para proteger tu dispositivo»). <strong>No pulses «Entendido»</strong>:
+        pulsa <strong>«Más detalles»</strong>.</li>
+    <li>Al desplegarse el aviso, pulsa <strong>«Instalar de todas formas»</strong>
+        (otra vez: no «Entendido») y se instalará.</li>
     <li>Abre la app, guarda tu tarjeta y acércala al NFC para consultar el saldo.</li>
   </ol>
+  <figure class="shot">
+    <img src="img/paso-mas-detalles.jpeg" alt="Aviso de Google Play Protect: pulsa Más detalles" loading="lazy">
+    <figcaption>Paso 1 · en el aviso de Play Protect pulsa «Más detalles»</figcaption>
+  </figure>
+  <figure class="shot">
+    <img src="img/paso-instalar-todas-formas.jpeg" alt="Aviso desplegado: pulsa Instalar de todas formas" loading="lazy">
+    <figcaption>Paso 2 · pulsa «Instalar de todas formas»</figcaption>
+  </figure>
 
   <h2>✨ Qué incluye</h2>
   <ul>
@@ -108,6 +130,8 @@
         para la tarifa joven de menores de 15 años.</li>
     <li><strong>Reloj por tarjeta:</strong> «Reloj de la tarjeta → Ajustar» corrige el
         desfase de la hora y recalcula el historial al momento.</li>
+    <li><strong>Guía de instalación con capturas:</strong> explica paso a paso el aviso
+        de Google Play Protect («Más detalles» → «Instalar de todas formas»).</li>
   </ul>
 
   <div class="note">
