@@ -70,7 +70,7 @@
   <div class="hero">
     <div class="emoji">🚌💳</div>
     <h1>Saldo Consorcio Andalucía</h1>
-    <p class="version">v14 · 30 dic 2026, 13:57 · Android (APK)</p>
+    <p class="version">v15 · 30 dic 2026, 14:35 · Android (APK)</p>
   </div>
   <p class="desc">
     Consulta el <strong>saldo de tu tarjeta del Consorcio de Transporte de Andalucía</strong>
@@ -121,6 +121,26 @@
     <li>Horarios de toda Andalucía: autobuses de las 9 áreas, Cercanías, barcas,
         metro (Sevilla, Málaga y Granada) y tranvía (Sevilla), con paradas
         favoritas, día completo e intercambio origen/destino.</li>
+  </ul>
+
+  <h2>🕒 Novedades de la v15</h2>
+  <ul>
+    <li><strong>Adiós a los horarios duplicados:</strong> Renfe aparecía repetido
+        hasta 4 veces (el mismo tren registrado en varios calendarios) y el metro
+        de Sevilla mostraba pasadas de periodos que ya habían acabado. Se
+        aplican las vigencias oficiales (start/end date) y se elimina lo
+        repetido también en «Ver el día completo».</li>
+    <li><strong>Terminales limpios:</strong> en estaciones terminal ya no se
+        cuela como «salida» la llegada del sentido contrario.</li>
+    <li><strong>Metro de Málaga:</strong> transbordo entre andenes de la misma
+        estación (El Perchel y Guadalmedina L1 ↔ L2), que el feed numera como
+        paradas distintas.</li>
+    <li><strong>Sin transbordos falsos:</strong> paradas homónimas de pueblos
+        distintos (p. ej. «Mercadona» a 150 km) ya no se confunden; los
+        transbordos entre andenes exigen estar a menos de 700 m.</li>
+    <li><strong>Parser CSV robusto:</strong> descripciones de paradas con comas
+        ya no descuadran las columnas (afectaba a paradas del metro de Málaga
+        y a sus coordenadas).</li>
   </ul>
 
   <h2>🕒 Novedades de la v14</h2>
