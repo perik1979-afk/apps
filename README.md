@@ -5,6 +5,7 @@ Web de aplicaciones hechas por mí, con descarga directa en APK.
 ## Apps publicadas
 
 - **Saldo Consorcio Andalucía** — saldo y viajes de la tarjeta del Consorcio de transporte por NFC, sin anuncios ni internet.
+- **Rigoberta Weather** — el tiempo en directo de la estación Rigoberta y de cualquier estación Weathercloud: previsión por horas, mareas, mapas animados, avisos AEMET y widget.
 
 ## Despliegue
 

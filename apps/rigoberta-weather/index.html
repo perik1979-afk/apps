@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rigoberta Weather · Apps de Perik</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, #12241c 0%, #16213e 100%);
+    color: #eee;
+    min-height: 100vh;
+    padding: 2rem 1rem;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; }
+  a { color: #7bed9f; }
+  .back { text-decoration: none; font-size: .9rem; }
+  .hero { text-align: center; margin: 1.5rem 0 2rem; }
+  .hero .emoji { font-size: 4rem; }
+  .hero .appicon {
+    width: 96px;
+    height: 96px;
+    border-radius: 22px;
+    box-shadow: 0 8px 24px rgba(0,0,0,.45);
+    border: 1px solid #2a3a5a;
+  }
+  h1 {
+    font-size: 1.7rem;
+    margin-top: .6rem;
+    background: linear-gradient(90deg, #2ecc71, #7bed9f);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .version { color: #999; margin-top: .3rem; font-size: .9rem; }
+  .desc { color: #ccd; line-height: 1.55; margin-bottom: 1.5rem; }
+  .btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background: linear-gradient(90deg, #007A33, #2ecc71);
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.15rem;
+    padding: 1rem;
+    border-radius: 12px;
+    margin-bottom: .6rem;
+  }
+  .btn:hover { filter: brightness(1.1); }
+  .size { text-align: center; color: #889; font-size: .85rem; margin-bottom: 2rem; }
+  h2 { font-size: 1.1rem; margin: 1.4rem 0 .6rem; color: #7bed9f; }
+  ul, ol { margin-left: 1.3rem; line-height: 1.7; color: #ccd; }
+  .note {
+    background: #0f3460;
+    border: 1px solid #1a4a7a;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-top: 1.5rem;
+    color: #aab;
+    font-size: .9rem;
+    line-height: 1.5;
+  }
+  .shot { text-align: center; margin: .9rem 0; }
+  .shot img {
+    max-width: 100%;
+    border-radius: 12px;
+    border: 1px solid #2a3a5a;
+  }
+  .shot figcaption { color: #889; font-size: .8rem; margin-top: .3rem; }
+  footer { text-align: center; margin-top: 3rem; color: #556; font-size: .85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">← Volver a Apps de Perik</a>
+  <div class="hero">
+    <img class="appicon" src="img/icono.png" alt="Icono de Rigoberta Weather">
+    <h1>Rigoberta Weather</h1>
+    <p class="version">v1.12 · 31 dic 2026, 08:50 · Android (APK)</p>
+  </div>
+  <p class="desc">
+    El tiempo en directo de la estación meteorológica <strong>Rigoberta</strong>
+    (Weathercloud, Puerto Real, Cádiz) y de <strong>cualquier estación Weathercloud</strong> cercana o de
+    la población que elijas: condiciones actuales, previsión por horas y a 7 días, mareas,
+    mapas animados, avisos oficiales de AEMET y widget de pantalla de inicio.
+    <strong>Sin anuncios</strong> y con copia sin conexión de los últimos datos.
+  </p>
+  <a class="btn" href="rigoberta-weather.apk" download>⬇️ Descargar APK (11 MB)</a>
+  <p class="size">Android 8.0 o superior · instalación directa, no requiere Play Store</p>
+
+  <h2>📲 Cómo instalarla (paso a paso)</h2>
+  <ol>
+    <li>Pulsa el botón de arriba y descarga el APK.</li>
+    <li>Ábrelo desde el gestor de descargas del teléfono.</li>
+    <li>Como la app <strong>no está verificada por Google</strong>, el móvil pedirá
+        permiso: acepta <em>«Permitir» / «Instalar apps de origen desconocido»</em>
+        para poder instalarla.</li>
+    <li>Aparecerá el aviso de <strong>Google Play Protect</strong> («Aplicación
+        bloqueada para proteger tu dispositivo»). <strong>No pulses «Entendido»</strong>:
+        pulsa <strong>«Más detalles»</strong>.</li>
+    <li>Al desplegarse el aviso, pulsa <strong>«Instalar de todas formas»</strong>
+        (otra vez: no «Entendido») y se instalará.</li>
+    <li>Abre la app y toca el botón de recargar: la primera vez necesita internet para
+        descargar los datos de la estación.</li>
+  </ol>
+  <figure class="shot">
+    <img src="img/paso-mas-detalles.jpeg" alt="Aviso de Google Play Protect: pulsa Más detalles" loading="lazy">
+    <figcaption>Paso 1 · en el aviso de Play Protect pulsa «Más detalles»</figcaption>
+  </figure>
+  <figure class="shot">
+    <img src="img/paso-instalar-todas-formas.jpeg" alt="Aviso desplegado: pulsa Instalar de todas formas" loading="lazy">
+    <figcaption>Paso 2 · pulsa «Instalar de todas formas»</figcaption>
+  </figure>
+  <p class="size">
+    ℹ️ El aviso puede variar según la versión de Android: en algunos móviles
+    «Instalar de todas formas» aparece directamente, sin necesidad de pulsar
+    «Más detalles». En cualquier caso, no pulses «Entendido» hasta ver la opción
+    de instalar.
+  </p>
+
+  <h2>✨ Qué incluye</h2>
+  <ul>
+    <li><strong>Inicio en directo:</strong> temperatura, descripción del tiempo, sensación,
+        humedad, viento, presión, máximas y mínimas del día, con tarjetas de un vistazo
+        (lluvia, mareas, sol, radiación, UV) y rosa de los vientos.</li>
+    <li><strong>Cualquier estación Weathercloud:</strong> las 15 más cercanas por GPS o buscando
+        cualquier población; cambia de estación y se actualiza toda la app (Inicio, mareas,
+        previsión, widget…).</li>
+    <li><strong>Favoritas:</strong> marca estaciones con la estrella; aparecen arriba al elegir
+        estación, en una sección <em>Favoritas</em> del menú lateral y en el comparador
+        <em>«Tus estaciones»</em> de Inicio, con sus condiciones actuales de un vistazo.</li>
+    <li><strong>Previsión por horas:</strong> las próximas 48 h agrupadas por día, con icono,
+        temperatura, viento y probabilidad de lluvia hora a hora.</li>
+    <li><strong>Previsión a 7 días</strong> y <strong>mapas animados</strong> (viento, temperatura,
+        agua, oleaje, lluvia, nubes, humedad y presión) con 24 fotogramas hora a hora.</li>
+    <li><strong>Mareas</strong> (Open-Meteo Marine): altura actual, próximas pleamares y bajamares,
+        gráfica desplazable de 16 días, tipo de marea y estado del mar.</li>
+    <li><strong>Avisos oficiales de AEMET:</strong> muestra y notifica los avisos por
+        lluvia, viento, oleaje, calor, frío, nieve, niebla… con su <strong>nivel</strong>
+        (amarillo, naranja, rojo…), la zona afectada y <strong>el motivo del aviso</strong>.
+        Requiere pegar en Ajustes una clave gratuita de
+        <a href="https://opendata.aemet.es" target="_blank" rel="noopener">opendata.aemet.es</a>.</li>
+    <li><strong>Aviso de lluvia:</strong> notifica cuando empieza a llover en la estación y
+        avisa <em>antes</em> si la previsión marca lluvia en la próxima hora y media
+        («Se espera lluvia sobre las 14:00, probabilidad 80 %»).</li>
+    <li><strong>Alertas configurables:</strong> ráfaga máxima, helada, frío y calor, con
+        umbrales ajustables con deslizadores.</li>
+    <li><strong>Widget de pantalla de inicio:</strong> degradado según el tiempo y el día/noche,
+        temperatura en grande, pleamar, bajamar, viento, lluvia y amanecer/atardecer;
+        con botón <strong>«⇆ Cambiar estación»</strong> para pasar a la siguiente favorita
+        sin abrir la app.</li>
+    <li><strong>Atajos del icono:</strong> mantén pulsado el icono de la app para abrir
+        directamente Inicio o una de tus estaciones favoritas.</li>
+    <li><strong>Compartir:</strong> un toque comparte el resumen del día como texto;
+        una <strong>pulsación larga</strong> lo convierte en una <strong>tarjeta de imagen</strong>
+        con el degradado del tiempo, lista para WhatsApp.</li>
+    <li><strong>Historial</strong> con récords locales y comparador de días,
+        <strong>Evolución</strong> en gráficas (día, semana, mes) y <strong>Estadísticas</strong>.</li>
+    <li><strong>Copia sin conexión</strong> de los últimos datos, actualización automática
+        cada 5 minutos, tirar para refrescar y tema claro/oscuro según el móvil.</li>
+  </ul>
+
+  <h2>🕒 Novedades de la v1.12</h2>
+  <ul>
+    <li><strong>Previsión por horas:</strong> nueva pantalla <em>Por horas</em> (menú → Predicción)
+        con las próximas 48 h de la estación: tiempo, temperatura, viento en km/h y
+        probabilidad de lluvia con barra azul.</li>
+    <li><strong>Aviso anticipado de lluvia:</strong> te avisa antes de que llegue, no solo
+        cuando ya está lloviendo.</li>
+    <li><strong>Avisos oficiales de AEMET:</strong> nivel rojo, naranja, amarillo…
+        explicando el motivo de cada aviso, y notificación de los nuevos.</li>
+    <li><strong>Comparador «Tus estaciones»:</strong> condiciones actuales de todas tus
+        favoritas en Inicio; un toque cambia de estación.</li>
+    <li><strong>Atajos del icono:</strong> manteniendo pulsado el icono salen Inicio y hasta
+        4 estaciones favoritas.</li>
+    <li><strong>Widget interactivo:</strong> botón «⇆ Cambiar estación» para cambiar de
+        favorita sin abrir la app.</li>
+    <li><strong>Compartir como imagen:</strong> pulsación larga en el botón de compartir
+        para generar una tarjeta con el resumen del tiempo.</li>
+    <li><strong>Estaciones favoritas</strong> con estrella y sección propia en el menú.</li>
+  </ul>
+
+  <div class="note">
+    🔒 La app no tiene anuncios ni registro. Necesita conexión a internet para los datos
+    meteorológicos (Weathercloud y Open-Meteo, ambos gratuitos y sin clave); si no hay
+    conexión, muestra la última copia guardada. La firma es propia, así que cuando suba
+    una versión nueva basta con descargarla e instalarla encima: se conservan tus ajustes,
+    favoritas y estaciones guardadas. Los avisos de AEMET necesitan una clave gratuita
+    que se solicita en opendata.aemet.es y se pega en Ajustes.
+  </div>
+
+  <footer>Hecho con OpenCode · <span id="fecha"></span></footer>
+</div>
+<script>document.getElementById("fecha").textContent = new Date().toLocaleDateString("es-ES");</script>
+</body>
+</html>
